@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مطبخ أم حسن | أكل بيتي مصري في مصر الجديدة</title>
+  <meta name="description" content="أكل بيتي مصري أصيل في مصر الجديدة منذ ٢٠١٢. محشي ورق عنب، ملوخية بالفراخ، مشويات على الفحم وطواجن وحلويات شرقية. اطلب مباشرة على واتساب.">
+  <meta name="theme-color" content="#fbf4e8">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:title" content="مطبخ أم حسن | أكل بيتي مصري في مصر الجديدة">
+  <meta property="og:description" content="محشي بيتلف على إيد واحدة، مشويات على الفحم، وطواجن بالسمنة البلدي. توصيل خلال ٤٥ دقيقة في مصر الجديدة والنزهة.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مطبخ أم حسن | أكل بيتي مصري">
+  <meta name="twitter:description" content="أكل بيتي طازة كل يوم في مصر الجديدة. اطلب على واتساب.">
+  <meta name="twitter:image" content="assets/hero.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "مطبخ أم حسن",
+    "servesCuisine": "Egyptian Home Cooking",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "24 El Khalifa El Maamoun St, Hegaz Square, Heliopolis",
+      "addressLocality": "Cairo",
+      "addressCountry": "EG"
+    },
+    "openingHours": ["Sa-Th 12:00-24:00", "Fr 14:00-24:00"]
+  }
+  </script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#hero">
+    <span class="brand-dot" aria-hidden="true"></span>
+    <span>مطبخ أم حسن</span>
+  </a>
+  <nav class="top-nav" aria-label="التنقل الرئيسي">
+    <a href="#menu">المنيو</a>
+    <a href="#gallery">من المطبخ</a>
+    <a href="#info">المواعيد والعنوان</a>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="bag-pill" id="headerBagBtn" aria-label="عرض السلة" hidden>
+      <span class="bag-dot"></span>
+      <span id="headerBagCount">٠</span>
+    </button>
+    <a class="top-cta" href="#menu">اطلب الآن</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <div class="hero-frame">
+        <img src="assets/hero.jpg" alt="سفرة أكل بيتي مصري من مطبخ أم حسن: محشي ورق عنب، كباب وكفتة على الفحم، وملوخية" width="1200" height="900" fetchpriority="high">
+        <div class="hero-badge">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <div>
+            <b>٤.٩ من ٥</b>
+            <span>+١٬٢٠٠ طلب في مصر الجديدة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-text">
+      <p class="eyebrow">مصر الجديدة · من ٢٠١٢</p>
+      <h1>أكل بيتي،<br>زي ما اتعودت.</h1>
+      <p class="lead">محشي بيتلف على إيد واحدة، وملوخية بتتقطع ناشفة، وفراخ وكباب بيتشووا على الفحم. بنطبخ كل يوم من الصبح، ونخلص لما الحلل تخلص.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#menu">اختار أكلك من المنيو</a>
+        <a class="btn btn-ghost" href="#" data-wa="generic">كلمنا على واتساب</a>
+      </div>
+      <div class="hero-meta">
+        <span class="status-pill" id="openStatus"><i aria-hidden="true"></i> جاري التحقق من المواعيد</span>
+        <span class="meta-sep" aria-hidden="true">·</span>
+        <span>توصيل سخن في ٤٥ دقيقة</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="مميزات مطبخ أم حسن">
+    <div class="strip-item">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 11h14v5a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5v-5Z"/><path d="M3 11h18M9 6c0-1.5 1-2 1-3M14 6c0-1.5 1-2 1-3"/></svg>
+      <div><b>طازة كل يوم</b><span>بنطبخ الصبح بسمنة بلدي، من غير تسخين ولا تجميد</span></div>
+    </div>
+    <div class="strip-item">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <div><b>توصيل ٤٥ دقيقة</b><span>سخن ومتغلف كويس في مصر الجديدة والنزهة</span></div>
+    </div>
+    <div class="strip-item">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 7 9 18l-5-5"/></svg>
+      <div><b>مفيش حد أدنى</b><span>اطلب طبق واحد أو عزومة عيلة كاملة</span></div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">المنيو اليومي</p>
+        <h2>اللي في الحلل النهارده</h2>
+        <p class="sub">دوس على <b>+</b> وضيف اللي نفسك فيه، وهتقدر تعدّل الكمية وتبعت الطلب جاهز على واتساب في ثانية.</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="أقسام المنيو">
+        <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">الكل</button>
+        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="grills">المشويات</button>
+        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="home">الأكل البيتي</button>
+        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="sweets">الحلو</button>
+      </div>
+    </div>
+
+    <div class="menu-grid">
+      <div class="cat" data-cat="grills">
+        <h3><span>المشويات</span><i></i></h3>
+        <ul>
+          <li data-name="كباب نص كيلو" data-price="285">
+            <div class="dish">
+              <div class="dish-top"><b>كباب نص كيلو</b><span class="tag">الأكثر طلبًا</span></div>
+              <p>مشوي على الفحم، مع أرز وسلطة بلدي وطحينة</p>
+            </div>
+            <em class="price">٢٨٥</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل كباب نص كيلو" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة كباب نص كيلو">+</button>
+            </div>
+          </li>
+          <li data-name="ربع فرخة مشوية" data-price="95">
+            <div class="dish">
+              <div class="dish-top"><b>ربع فرخة مشوية</b></div>
+              <p>متبلة من الليل بالبصل والتوابل، مع عيش وتومية</p>
+            </div>
+            <em class="price">٩٥</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل ربع فرخة مشوية" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة ربع فرخة مشوية">+</button>
+            </div>
+          </li>
+          <li data-name="كفتة مشوية ٦ أصابع" data-price="130">
+            <div class="dish">
+              <div class="dish-top"><b>كفتة ٦ أصابع</b></div>
+              <p>لحمة بلدي بالبقدونس والبصل، مع بطاطس محمرة</p>
+            </div>
+            <em class="price">١٣٠</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل كفتة ٦ أصابع" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة كفتة ٦ أصابع">+</button>
+            </div>
+          </li>
+          <li data-name="طرب مشوي ٤ قطع" data-price="175">
+            <div class="dish">
+              <div class="dish-top"><b>طرب مشوي ٤ قطع</b></div>
+              <p>متحمر على الفحم، مع سلطة طحينة وعيش بلدي</p>
+            </div>
+            <em class="price">١٧٥</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل طرب مشوي" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة طرب مشوي">+</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="cat" data-cat="home">
+        <h3><span>الأكل البيتي</span><i></i></h3>
+        <ul>
+          <li data-name="محشي ورق عنب طبق" data-price="85">
+            <div class="dish">
+              <div class="dish-top"><b>محشي ورق عنب</b><span class="tag">توقيع أم حسن</span></div>
+              <p>طبق مشكل مع كوسة وفلفل، متسقي بالشوربة والسمنة البلدي</p>
+            </div>
+            <em class="price">٨٥</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل محشي ورق عنب" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة محشي ورق عنب">+</button>
+            </div>
+          </li>
+          <li data-name="ملوخية بالفراخ" data-price="75">
+            <div class="dish">
+              <div class="dish-top"><b>ملوخية بالفراخ</b></div>
+              <p>بطشة التوم والكزبرة، مع طبق أرز بالشعرية</p>
+            </div>
+            <em class="price">٧٥</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل ملوخية بالفراخ" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة ملوخية بالفراخ">+</button>
+            </div>
+          </li>
+          <li data-name="طاجن بامية باللحمة" data-price="110">
+            <div class="dish">
+              <div class="dish-top"><b>طاجن بامية باللحمة</b></div>
+              <p>لحمة موزة دايبة في الفرن لحد ما الصلصة تتسبك</p>
+            </div>
+            <em class="price">١١٠</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل طاجن بامية" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة طاجن بامية">+</button>
+            </div>
+          </li>
+          <li data-name="مكرونة بشاميل قطعة" data-price="80">
+            <div class="dish">
+              <div class="dish-top"><b>مكرونة بشاميل</b></div>
+              <p>قطعة سخنة بوش دهبي، لحمة معصجة وبشاميل كريمي</p>
+            </div>
+            <em class="price">٨٠</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل مكرونة بشاميل" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة مكرونة بشاميل">+</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="cat" data-cat="sweets">
+        <h3><span>الحلو</span><i></i></h3>
+        <ul>
+          <li data-name="أرز بلبن" data-price="35">
+            <div class="dish">
+              <div class="dish-top"><b>أرز بلبن في الفرن</b></div>
+              <p>بقشطة بلدي، وش بني متحمر ومكسرات</p>
+            </div>
+            <em class="price">٣٥</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل أرز بلبن" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة أرز بلبن">+</button>
+            </div>
+          </li>
+          <li data-name="أم علي" data-price="55">
+            <div class="dish">
+              <div class="dish-top"><b>أم علي</b><span class="tag">الأكثر طلبًا</span></div>
+              <p>طاجن فردي سخن من الفرن بالفستق والزبيب والقشطة</p>
+            </div>
+            <em class="price">٥٥</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل أم علي" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة أم علي">+</button>
+            </div>
+          </li>
+          <li data-name="كنافة بالقشطة" data-price="65">
+            <div class="dish">
+              <div class="dish-top"><b>كنافة بالقشطة</b></div>
+              <p>قطعة كبيرة مقرمشة بالسمنة البلدي والقطر الخفيف</p>
+            </div>
+            <em class="price">٦٥</em>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn minus" aria-label="تقليل كنافة بالقشطة" hidden>−</button>
+              <span class="qty-val" aria-live="polite" hidden>٠</span>
+              <button type="button" class="add" aria-label="إضافة كنافة بالقشطة">+</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery" aria-label="صور من المطبخ">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">من المطبخ مباشرة</p>
+        <h2>الأكل قبل الكلام</h2>
+      </div>
+      <p class="sub">دوس على أي صورة عشان تشوفها كاملة.</p>
+    </div>
+    <div class="rail">
+      <figure class="g" data-tilt>
+        <img src="assets/g1-mahshi.jpg" alt="محشي ورق عنب وكوسة وفلفل لسه طالع من الحلة" loading="lazy" width="600" height="750">
+        <figcaption>محشي لسه طالع من الحلة</figcaption>
+      </figure>
+      <figure class="g" data-tilt>
+        <img src="assets/g2-grills.jpg" alt="مشويات كباب وكفتة على الفحم مع عيش وطحينة" loading="lazy" width="600" height="750">
+        <figcaption>مشويات على الفحم</figcaption>
+      </figure>
+      <figure class="g" data-tilt>
+        <img src="assets/g3-molokhia.jpg" alt="طاجن ملوخية بالطشة مع عيش بلدي سخن" loading="lazy" width="600" height="750">
+        <figcaption>ملوخية بالطشة والعيش البلدي</figcaption>
+      </figure>
+      <figure class="g" data-tilt>
+        <img src="assets/g4-table.jpg" alt="ترابيزة العيلة مع الكباب والطحينة والسلطة البلدي" loading="lazy" width="600" height="750">
+        <figcaption>سفرة العيلة والطحينة</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="info" id="info">
+    <div class="card">
+      <p class="eyebrow">المواعيد</p>
+      <h3>مواعيد الشغل</h3>
+      <dl>
+        <div><dt>السبت – الخميس</dt><dd>١٢ ظهرًا – ١٢ بعد نص الليل</dd></div>
+        <div><dt>الجمعة</dt><dd>٢ ظهرًا – ١٢ بعد نص الليل</dd></div>
+      </dl>
+      <p class="note">الطلبات بتقفل نص ساعة قبل الميعاد. للعزومات الكبيرة يفضل الحجز قبلها بيوم.</p>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">المكان</p>
+      <h3>إحنا فين</h3>
+      <p class="addr">٢٤ شارع الخليفة المأمون، ميدان الحجاز، مصر الجديدة، القاهرة</p>
+      <p class="note">قدام صيدلية العزبي، الدور الأرضي. متاح استلام من الفرع أو توصيل.</p>
+      <div class="card-links">
+        <a class="link" href="https://www.google.com/maps/search/?api=1&query=24+El+Khalifa+El+Maamoun+Heliopolis+Cairo" target="_blank" rel="noopener">افتح على خرائط جوجل ←</a>
+        <a class="link muted-link" href="#" data-wa="generic">كلمنا نوصفلك ←</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="eyebrow foot-eye">سخن وعلى الباب</p>
+  <p class="foot-title">جعانين؟ ابعتلنا طلبك دلوقتي.</p>
+  <a class="btn btn-primary btn-lg" href="#" data-wa="generic">اطلب على واتساب</a>
+  <small>مطبخ أم حسن · مصر الجديدة، القاهرة · أكل بيتي منذ ٢٠١٢</small>
+</footer>
+
+<!-- Sticky Cart Bar -->
+<div class="cartbar" id="cartbar" hidden>
+  <button type="button" class="cart-summary" id="openCartSheet">
+    <b id="cartCount">٠ أصناف</b>
+    <span id="cartTotal">٠ جنيه · مراجعة الطلب</span>
+  </button>
+  <a class="btn btn-primary" id="orderBtn" href="#" data-wa="cart">ابعت الطلب</a>
+</div>
+
+<!-- Order Review Sheet Modal -->
+<div class="modal" id="cartModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-sheet">
+    <div class="sheet-head">
+      <h3 id="cartModalTitle">ملخص طلبك</h3>
+      <button type="button" class="icon-close" data-close aria-label="إغلاق">×</button>
+    </div>
+    <ul class="sheet-items" id="sheetItems"></ul>
+    <label class="sheet-field">
+      <span>العنوان أو ملاحظة للأكل <small>(اختياري)</small></span>
+      <input type="text" id="orderAddress" placeholder="مثلًا: شارع الميرغني، عمارة ١٠، بدون شطة">
+    </label>
+    <div class="sheet-total">
+      <span>الإجمالي</span>
+      <strong id="sheetTotal">٠ جنيه</strong>
+    </div>
+    <div class="sheet-actions">
+      <a class="btn btn-primary btn-block" id="sheetWaBtn" href="#" data-wa="cart">تأكيد وإرسال على واتساب</a>
+      <button type="button" class="btn-text" id="clearCartBtn">تفريغ السلة</button>
+    </div>
+  </div>
+</div>
+
+<!-- Gallery Lightbox Modal -->
+<div class="modal lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+  <div class="modal-backdrop" data-close></div>
+  <figure class="lb-content">
+    <button type="button" class="icon-close lb-close" data-close aria-label="إغلاق">×</button>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
